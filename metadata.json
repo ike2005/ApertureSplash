@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "headers_down_1w@icloud.com",
+                "Name": "ike2005"
+            }
+        ],
+        "Category": "",
+        "Description": "Aperture Science boot screen",
+        "Id": "Aperture",
+        "License": "GPLv3",
+        "Name": "Aperture",
+        "Website": "https://github.com/ike2005/ApertureSplash"
+    }
+}
